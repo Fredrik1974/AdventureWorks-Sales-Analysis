@@ -2,8 +2,7 @@
 
 ## Projektbeskrivning
 
-Individuell inlämningsuppgift inom SQL och databaser
-på Data Scientist-utbildningen vid EC Utbildning.
+Individuell inlämningsuppgift inom SQL och databaser.
 
 Projektets syfte är att analysera registrerad försäljning
 i AdventureWorks2025 med hjälp av SQL och Python.

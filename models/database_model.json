@@ -1,0 +1,500 @@
+{
+  "tables": [
+    {
+      "id": "ggP9ATrh15PAH-vDnc8Pn",
+      "name": "SalesOrderDetail",
+      "x": -95.27098937500023,
+      "y": -812.8510987499998,
+      "locked": false,
+      "fields": [
+        {
+          "name": "SalesOrderIDetailID",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "unsigned": true,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "id": "17wWtP_89nnqbyyaRzPEq"
+        },
+        {
+          "id": "6LakC9ovw33XoMhnCd0CD",
+          "name": "SalesOrderID",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "WJEXbvdC1rIUQMIfytx38",
+          "name": "ProductID",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "xmF8To17AQeFDCUcdh23f",
+          "name": "OrderQty",
+          "type": "SMALLINT",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "occDhb9XkkfFdqwB6abIz",
+          "name": "UnitPrice",
+          "type": "DECIMAL",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "19,4"
+        },
+        {
+          "id": "ZQa_6OiSXuxlpEAJ5_flu",
+          "name": "UnitPriceDiscount",
+          "type": "DECIMAL",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "19,4"
+        },
+        {
+          "id": "YuuoirL1RDGoEN7NDYZco",
+          "name": "LineTotal",
+          "type": "NUMERIC",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "Computed column: OrderQty * UnitPrice * (1 - UnitPriceDiscount)",
+          "size": "38,6"
+        }
+      ],
+      "comment": "",
+      "indices": [],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false,
+      "width": 302
+    },
+    {
+      "id": "xEQVKcP7rU4mpsAHlWvhj",
+      "name": "SalesOrderHeader",
+      "x": -44.808943750000026,
+      "y": -441.06546504394555,
+      "locked": false,
+      "fields": [
+        {
+          "name": "SalesOrderID",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "unsigned": true,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "id": "mTFiv9QzYRGWSYwPXpzV3"
+        },
+        {
+          "id": "8HWBmY5sh6z_JgQbSzmAZ",
+          "name": "CustomerID",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "ctIGJbH_gai2XSzYS6qkm",
+          "name": "TerritoryID",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "NsmntdfG-Z0-mndKQ-YAD",
+          "name": "OrderDate",
+          "type": "DATETIME",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        }
+      ],
+      "comment": "",
+      "indices": [],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false,
+      "width": 260
+    },
+    {
+      "id": "JvWuYzpU5-ce9Ej4IzBf_",
+      "name": "SalesTerritory",
+      "x": -37.08950673828076,
+      "y": -199.02553357910153,
+      "locked": false,
+      "fields": [
+        {
+          "name": "TerritoryID",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "unsigned": true,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "id": "Adk30lSITNvmdSwEwtvFx"
+        },
+        {
+          "id": "se8sAF4VHITH9H6c3yAXR",
+          "name": "CountryRegionCode",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "\tOriginal SQL Server data type: NVARCHAR(3)",
+          "size": 3,
+          "values": []
+        },
+        {
+          "id": "A9hiTNvnusq1tlIlR2_Zk",
+          "name": "Name",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "Original SQL Server data type: dbo.Name (NVARCHAR(50))",
+          "size": 50
+        },
+        {
+          "id": "qhyPf_BOFJcEmcP63r3Rc",
+          "name": "Group",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "\tOriginal SQL Server data type: NVARCHAR(50)",
+          "size": 50
+        }
+      ],
+      "comment": "",
+      "indices": [],
+      "uniqueConstraints": [],
+      "color": "#175e7a",
+      "collapsed": false,
+      "width": 256
+    },
+    {
+      "id": "6Ej0xGrO8RewRoAB3YXU9",
+      "name": "Product",
+      "x": -603.9550092578124,
+      "y": -810.3291471972655,
+      "locked": false,
+      "fields": [
+        {
+          "name": "ProductID",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "unsigned": true,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "id": "bSYenM8ehCD5u5suFs7Mc"
+        },
+        {
+          "id": "drBnXp5yOLnNMq4FOdEI7",
+          "name": "ProductSubcategoryID",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": false,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "e9RrhWlpsrDVb4XLTkJFl",
+          "name": "Name",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "Original SQL Server data type: dbo.Name (NVARCHAR(50))",
+          "size": 50
+        }
+      ],
+      "comment": "",
+      "indices": [],
+      "uniqueConstraints": [],
+      "color": "#447a17",
+      "collapsed": false,
+      "hidden": false,
+      "width": 324
+    },
+    {
+      "id": "Ib7EWZuBb_nBgCsXRwz5_",
+      "name": "ProductSubcategory",
+      "x": -601.006462480469,
+      "y": -534.3272388232422,
+      "locked": false,
+      "fields": [
+        {
+          "name": "ProductSubcategoryID",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "unsigned": true,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "id": "IdS7kAO2ao1HVV7kwLzpY"
+        },
+        {
+          "id": "N0obqR6tgEroKmfBgtxun",
+          "name": "ProductCategoryID",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "",
+          "size": "",
+          "values": []
+        },
+        {
+          "id": "k0QvOx749LylrnkXgvo6e",
+          "name": "Name",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "Original SQL Server data type: dbo.Name (NVARCHAR(50))",
+          "size": 50
+        }
+      ],
+      "comment": "",
+      "indices": [],
+      "uniqueConstraints": [],
+      "color": "#447a17",
+      "collapsed": false,
+      "width": 317
+    },
+    {
+      "id": "4qqJqp19QASZt0xkGItGY",
+      "name": "ProductCategory",
+      "x": -604.4441997656245,
+      "y": -290.38796342285127,
+      "locked": false,
+      "fields": [
+        {
+          "name": "ProductCategoryID",
+          "type": "INTEGER",
+          "default": "",
+          "check": "",
+          "primary": true,
+          "unique": false,
+          "unsigned": true,
+          "notNull": true,
+          "increment": true,
+          "comment": "",
+          "id": "5QuHmyPenWjdyFnpIaLjC"
+        },
+        {
+          "id": "ZMFDpi4n4V4d4M6SFRJf3",
+          "name": "Name",
+          "type": "VARCHAR",
+          "default": "",
+          "check": "",
+          "primary": false,
+          "unique": false,
+          "notNull": true,
+          "increment": false,
+          "comment": "Original SQL Server data type: dbo.Name (NVARCHAR(50))",
+          "size": 50
+        }
+      ],
+      "comment": "",
+      "indices": [],
+      "uniqueConstraints": [],
+      "color": "#447a17",
+      "collapsed": false,
+      "width": 317
+    }
+  ],
+  "relationships": [
+    {
+      "startTableId": "Ib7EWZuBb_nBgCsXRwz5_",
+      "startFieldId": "IdS7kAO2ao1HVV7kwLzpY",
+      "endTableId": "6Ej0xGrO8RewRoAB3YXU9",
+      "endFieldId": "drBnXp5yOLnNMq4FOdEI7",
+      "cardinality": "one_to_many",
+      "fields": [
+        {
+          "startFieldId": "IdS7kAO2ao1HVV7kwLzpY",
+          "endFieldId": "drBnXp5yOLnNMq4FOdEI7"
+        }
+      ],
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action",
+      "name": "fk_ProductSubcategory_ProductSubcategory_ID_Product",
+      "color": "#808080",
+      "id": "AD1Q4fCDqtM5pbZUleC8v"
+    },
+    {
+      "startTableId": "4qqJqp19QASZt0xkGItGY",
+      "startFieldId": "5QuHmyPenWjdyFnpIaLjC",
+      "endTableId": "Ib7EWZuBb_nBgCsXRwz5_",
+      "endFieldId": "N0obqR6tgEroKmfBgtxun",
+      "cardinality": "one_to_many",
+      "fields": [
+        {
+          "startFieldId": "5QuHmyPenWjdyFnpIaLjC",
+          "endFieldId": "N0obqR6tgEroKmfBgtxun"
+        }
+      ],
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action",
+      "name": "fk_ProductCategory_ProductCategory_ID_ProductSubcategory",
+      "color": "#808080",
+      "id": "n-OPYU4sdtXoN2tU9rwvq"
+    },
+    {
+      "startTableId": "JvWuYzpU5-ce9Ej4IzBf_",
+      "startFieldId": "Adk30lSITNvmdSwEwtvFx",
+      "endTableId": "xEQVKcP7rU4mpsAHlWvhj",
+      "endFieldId": "ctIGJbH_gai2XSzYS6qkm",
+      "cardinality": "one_to_many",
+      "fields": [
+        {
+          "startFieldId": "Adk30lSITNvmdSwEwtvFx",
+          "endFieldId": "ctIGJbH_gai2XSzYS6qkm"
+        }
+      ],
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action",
+      "name": "fk_SalesTerritory_Territory_ID_SalesOrderHeader",
+      "color": "#808080",
+      "id": "cLh611VTzN-4Nec55DvUj"
+    },
+    {
+      "startTableId": "6Ej0xGrO8RewRoAB3YXU9",
+      "startFieldId": "bSYenM8ehCD5u5suFs7Mc",
+      "endTableId": "ggP9ATrh15PAH-vDnc8Pn",
+      "endFieldId": "WJEXbvdC1rIUQMIfytx38",
+      "cardinality": "one_to_many",
+      "fields": [
+        {
+          "startFieldId": "bSYenM8ehCD5u5suFs7Mc",
+          "endFieldId": "WJEXbvdC1rIUQMIfytx38"
+        }
+      ],
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action",
+      "name": "fk_Product_Product_ID_SalesOrderDetails",
+      "color": "#808080",
+      "id": "Zk2rmzLAFYqeCAIPd7Dk5"
+    },
+    {
+      "startTableId": "ggP9ATrh15PAH-vDnc8Pn",
+      "startFieldId": "6LakC9ovw33XoMhnCd0CD",
+      "endTableId": "xEQVKcP7rU4mpsAHlWvhj",
+      "endFieldId": "mTFiv9QzYRGWSYwPXpzV3",
+      "cardinality": "many_to_one",
+      "fields": [
+        {
+          "startFieldId": "6LakC9ovw33XoMhnCd0CD",
+          "endFieldId": "mTFiv9QzYRGWSYwPXpzV3"
+        }
+      ],
+      "updateConstraint": "No action",
+      "deleteConstraint": "No action",
+      "name": "fk_SalesOrderDetails_SalesOrder_ID_SalesOrderHeader",
+      "color": "#808080",
+      "id": "TZRMEQEagq90p0pbNM5hp"
+    }
+  ],
+  "notes": [],
+  "subjectAreas": [],
+  "views": [],
+  "database": "mysql",
+  "title": "Untitled diagram"
+}

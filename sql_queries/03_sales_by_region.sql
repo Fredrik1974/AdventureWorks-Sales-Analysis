@@ -5,7 +5,10 @@ USE AdventureWorks2025;
 SELECT
     COALESCE(st.Name, N'Saknar region') AS SalesRegion,
     SUM(sod.LineTotal) AS TotalSales,
-    COUNT(DISTINCT soh.CustomerID) AS UniqueCustomers
+    COUNT(DISTINCT soh.CustomerID) AS UniqueCustomers,
+    SUM(sod.LineTotal) /
+        NULLIF(COUNT(DISTINCT soh.CustomerID), 0)
+        AS SalesPerCustomer
 
 FROM Sales.SalesOrderDetail AS sod
 
